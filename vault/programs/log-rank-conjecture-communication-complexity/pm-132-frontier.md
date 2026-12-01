@@ -6,7 +6,7 @@ title: "Map barriers, subcases & attack frontier for Log-Rank Conjecture in Comm
 kind: "think"
 status: "verified"
 weight: 30
-downstream: 0
+downstream: 2
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/log-rank-conjecture-communication-complexity/#step-pm-132-frontier"
@@ -29,6 +29,10 @@ Catalog known solved subcases, formal barriers, and concrete lemmas or counterex
 ### Requires
 
 - [[programs/log-rank-conjecture-communication-complexity/pm-132-formalize|Formalize Log-Rank Conjecture in Communication Complexity in Lean 4]]
+
+### Unlocks
+
+- [[programs/log-rank-conjecture-communication-complexity/frt_e0b8e0092117|Push the frontier: Log-Rank Conjecture in Communication Complexity]]
 
 <!-- agihome:end -->
 

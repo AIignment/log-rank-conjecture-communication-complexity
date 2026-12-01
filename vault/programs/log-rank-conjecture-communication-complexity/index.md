@@ -27,6 +27,8 @@ Prove that there is a universal constant C >= 1 such that, for every Boolean fun
 
 - [[programs/log-rank-conjecture-communication-complexity/pm-132-formalize|Formalize Log-Rank Conjecture in Communication Complexity in Lean 4]] `verified` · w20
 - [[programs/log-rank-conjecture-communication-complexity/pm-132-frontier|Map barriers, subcases & attack frontier for Log-Rank Conjecture in Communication Complexity]] `verified` · w30
+- [[programs/log-rank-conjecture-communication-complexity/frt_e0b8e0092117|Push the frontier: Log-Rank Conjecture in Communication Complexity]] `verified` · w60
+- [[programs/log-rank-conjecture-communication-complexity/task_888a9f84708fdeed|Determine the exact deterministic communication costs of XOR addressing]] `verified` · w10
 
 <!-- agihome:end -->
 

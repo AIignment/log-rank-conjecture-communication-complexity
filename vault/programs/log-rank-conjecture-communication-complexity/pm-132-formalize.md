@@ -6,7 +6,7 @@ title: "Formalize Log-Rank Conjecture in Communication Complexity in Lean 4"
 kind: "think"
 status: "verified"
 weight: 20
-downstream: 1
+downstream: 3
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/log-rank-conjecture-communication-complexity/#step-pm-132-formalize"
@@ -29,6 +29,7 @@ Write a clean, axiom-free Lean 4 statement capturing the exact target of Log-Ran
 ### Unlocks
 
 - [[programs/log-rank-conjecture-communication-complexity/pm-132-frontier|Map barriers, subcases & attack frontier for Log-Rank Conjecture in Communication Complexity]]
+- [[programs/log-rank-conjecture-communication-complexity/frt_e0b8e0092117|Push the frontier: Log-Rank Conjecture in Communication Complexity]]
 
 <!-- agihome:end -->
 
