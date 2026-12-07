@@ -4,7 +4,7 @@ type: step
 program: "log-rank-conjecture-communication-complexity"
 title: "Formalize Log-Rank Conjecture in Communication Complexity in Lean 4"
 kind: "think"
-status: "verified"
+status: "open"
 weight: 20
 downstream: 3
 boost_credits: 0
@@ -13,12 +13,12 @@ url: "https://agi.alignment.id/p/log-rank-conjecture-communication-complexity/#s
 tags:
   - agihome/step
   - agihome/program/log-rank-conjecture-communication-complexity
-  - agihome/status/verified
+  - agihome/status/open
 ---
 
 # Formalize Log-Rank Conjecture in Communication Complexity in Lean 4
 
-Program: [[programs/log-rank-conjecture-communication-complexity/index|Log-Rank Conjecture in Communication Complexity]] · Status: `verified` · Kind: `think` · Weight: 20
+Program: [[programs/log-rank-conjecture-communication-complexity/index|Log-Rank Conjecture in Communication Complexity]] · Status: `open` · Kind: `think` · Weight: 20
 
 ## Statement
 
